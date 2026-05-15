@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Deletion Policy | ParkPointer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0a0c;
+      --text: #f4f3ef;
+      --muted: #9a9892;
+      --accent: #e85555;
+      --border: rgba(255,255,255,0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    a { color: var(--accent); }
+    h1 { font-size: 1.75rem; margin: 0 0 0.25rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin: 2rem 0 0.75rem; }
+    p, li { color: var(--text); }
+    li { margin: 0.35rem 0; }
+    ul, ol { padding-left: 1.25rem; }
+    .back { margin-bottom: 2rem; font-size: 0.9rem; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+    .steps { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+    .steps ol { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="back">
+      <a href="https://blap.tech/">← Blap Technologies LLC</a>
+      · <a href="https://blap.tech/parkpointer/privacy.html">Privacy Policy</a>
+    </p>
+
+    <h1>ParkPointer Data Deletion Policy</h1>
+    <p class="meta">
+      <strong>Blap Technologies LLC</strong><br />
+      Effective date: May 15, 2026<br />
+      Last updated: May 15, 2026
+    </p>
+
+    <p>
+      This Data Deletion Policy explains how you can delete information associated with your use of
+      <strong>ParkPointer</strong> (“the App”), published by Blap Technologies LLC (“we,” “us,” or “our”).
+      It supplements our
+      <a href="https://blap.tech/parkpointer/privacy.html">Privacy Policy</a>.
+    </p>
+
+    <h2>1. Summary</h2>
+    <p>
+      ParkPointer is designed to keep your parking data <strong>on your device</strong>. We do not require an account,
+      and we do not store your saved parking location on our servers during normal use of the App.
+      <strong>You can delete your ParkPointer data yourself at any time</strong> using the steps below.
+    </p>
+
+    <h2>2. What You Can Delete</h2>
+    <p>Depending on the action you take, the following may be removed from your device:</p>
+    <ul>
+      <li>Your saved parking spot (GPS coordinates and timestamp);</li>
+      <li>Any optional note you added to that spot;</li>
+      <li>App settings stored by ParkPointer (such as distance units and feature toggles); and</li>
+      <li>Permission choices are managed by your phone’s system settings (see Section 4).</li>
+    </ul>
+
+    <h2>3. How to Delete Your Data</h2>
+
+    <h3 style="font-size: 1rem; margin: 1.25rem 0 0.5rem;">Option A — Clear data inside the App (recommended)</h3>
+    <div class="steps">
+      <ol>
+        <li>Open <strong>ParkPointer</strong>.</li>
+        <li>Go to the <strong>Settings</strong> tab.</li>
+        <li>Under <strong>Data</strong>, tap <strong>Clear all data</strong>.</li>
+        <li>Confirm when prompted.</li>
+      </ol>
+    </div>
+    <p>
+      This removes your saved parking spot and resets ParkPointer’s stored preferences on that device.
+      It does not uninstall the App.
+    </p>
+
+    <h3 style="font-size: 1rem; margin: 1.25rem 0 0.5rem;">Option B — Remove only your current parking spot</h3>
+    <p>
+      On the <strong>Navigate</strong> tab, use <strong>Clear spot</strong> (or equivalent control) to delete only the
+      active saved location while keeping your other settings.
+    </p>
+
+    <h3 style="font-size: 1rem; margin: 1.25rem 0 0.5rem;">Option C — Uninstall the App</h3>
+    <p>
+      Deleting ParkPointer from your iPhone or Android device removes the App and, in most cases, all data the App
+      stored locally on that device. Steps vary by device:
+    </p>
+    <ul>
+      <li><strong>iOS:</strong> Long-press the app icon → Remove App → Delete App.</li>
+      <li><strong>Android:</strong> Settings → Apps → ParkPointer → Uninstall (wording may vary by manufacturer).</li>
+    </ul>
+
+    <h2>4. Revoking Permissions</h2>
+    <p>
+      Clearing App data does not automatically revoke location or notification permissions. To stop the App from
+      accessing location or sending notifications:
+    </p>
+    <ul>
+      <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Location Services → ParkPointer, and
+          Settings → Notifications → ParkPointer.</li>
+      <li><strong>Android:</strong> Settings → Apps → ParkPointer → Permissions (and Notifications).</li>
+    </ul>
+    <p>
+      You can also adjust background location and auto-detect options inside ParkPointer’s <strong>Settings</strong> tab.
+    </p>
+
+    <h2>5. Data We May Hold</h2>
+    <p>
+      Because ParkPointer does not use a user account and does not upload your parking coordinates to our servers,
+      <strong>there is typically no parking history for us to delete on your behalf</strong> after you clear data or
+      uninstall the App.
+    </p>
+    <p>
+      We may retain limited information only if required by law or if you contact us (for example, the content of a
+      support email you send to us). You may ask us to delete correspondence-related personal information where applicable.
+    </p>
+
+    <h2>6. Third-Party Services</h2>
+    <p>
+      If you opened <strong>Apple Maps</strong> or <strong>Google Maps</strong> from ParkPointer, those services are
+      operated by Apple or Google. Deleting data in ParkPointer does not delete data those companies may hold under
+      their own policies. Review their settings or privacy tools separately.
+    </p>
+    <p>
+      Map display on Android may use Google’s Maps SDK; Google may process technical data needed to provide maps under
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s Privacy Policy</a>.
+    </p>
+
+    <h2>7. Requesting Help or Deletion by Email</h2>
+    <p>
+      If you cannot access the App, have a question about deletion, or believe we hold personal information about you
+      (for example, from a support request), contact us at
+      <a href="mailto:support@blap.tech">support@blap.tech</a> with the subject line
+      <strong>ParkPointer — Data deletion request</strong>.
+    </p>
+    <p>Please include:</p>
+    <ul>
+      <li>That you are requesting deletion related to ParkPointer;</li>
+      <li>The platform you use (iOS or Android), if known; and</li>
+      <li>A brief description of your request.</li>
+    </ul>
+    <p>
+      We will respond within a reasonable time and no later than required by applicable law (for example, where GDPR or
+      similar laws apply). Because we do not operate ParkPointer accounts, we may not be able to delete on-device data
+      remotely; we will guide you through in-app or device steps when that is the case.
+    </p>
+
+    <h2>8. California and Other Privacy Rights</h2>
+    <p>
+      If you are a California resident or live in a region with privacy rights (such as access, correction, or deletion),
+      you may submit a request using the contact information above. We will verify and respond as required by law.
+      ParkPointer’s primary deletion method remains on-device control via <strong>Clear all data</strong> or uninstalling the App.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Data Deletion Policy from time to time. The “Last updated” date at the top indicates the current version.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      <strong>Blap Technologies LLC</strong><br />
+      Oklahoma, United States<br />
+      Email: <a href="mailto:support@blap.tech">support@blap.tech</a>
+    </p>
+
+    <hr />
+    <p class="meta">
+      See also:
+      <a href="https://blap.tech/parkpointer/privacy.html">ParkPointer Privacy Policy</a>
+    </p>
+  </div>
+</body>
+</html>
